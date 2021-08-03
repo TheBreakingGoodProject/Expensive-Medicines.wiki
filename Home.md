@@ -1,4 +1,4 @@
-Welcome to the Expensive Medicines wiki!
+Below you will find a list of medicines that have been increasing in price or are at risk of a price increase. We are in the process of creating a page for each medicine that will contain more information about its use and accessibility to the medicine.
 
 ## **Off-patent essential medicines that have been price hiked<sup>1</sup>**
 <img width="1000" alt="the chemical structures of off patent essential medicines that have been hiked in price; pyrimethamine, cycloserine, albendazole, flucytosine, procarbazine, praziquantel, chlorambucil, penicillamine" src="https://user-images.githubusercontent.com/61669512/127978413-7e384053-9c2d-4ec6-80bd-742e0126ec0f.png">
