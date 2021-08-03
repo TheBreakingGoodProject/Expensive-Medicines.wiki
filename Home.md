@@ -12,4 +12,4 @@ Welcome to the Expensive Medicines wiki!
 ## References
 1. Alpren, J.D., Song, J. and Stauffer, W.M. (2016) Essential Medicines in the United States - Why Access is Diminishing, _The New England Journal of Medicine_, 374(20), pp 1904-1907 DOI:10.1056/NEJMp1601559
 2. Marsh, T. (2020) Live Updates: January Drug Price Hikes Are Here, _GoodRx_, accessed 24 March 2021 <https://www.goodrx.com/blog/january-drug-price-hikes-2020/>
-3. Marsh, T. (2021) Live Updates: January 2021 Drug Price Increases, _GoodRx_, accessed 24 March 2021 <hhttps://www.goodrx.com/blog/january-drug-price-hikes-2021//>
+3. Marsh, T. (2021) Live Updates: January 2021 Drug Price Increases, _GoodRx_, accessed 24 March 2021 <https://www.goodrx.com/blog/january-drug-price-hikes-2021/>
