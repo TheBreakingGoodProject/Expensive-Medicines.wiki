@@ -6,5 +6,10 @@ Welcome to the Expensive Medicines wiki!
 ## **Essential medicines at risk of price hikes<sup>1</sup>**
 <img width="1000" alt="the chemical structures of essential medicines that are at risk of being hiked in price; pyrazinamide, ethionamide, sulfadiazine, chlofazimine, pentamidine, dapsone, benznidazole, permethrin, p-aminosalicyclic acid" src="https://user-images.githubusercontent.com/61669512/127978481-efa52a18-3591-4cd5-8ecb-58f982e9666a.png">
 
-## **Medicines that have had an increase in price in 2020 or 2021<sup>2</sup>**
+## **Medicines that have had an increase in price in 2020 or 2021<sup>2,3</sup>**
 <img width="1000" alt="the chemical structures of medicines that have increase in price in 2020 and/or 2021; vorpaxar, clorazepate, triamterene, isocarboxazid, diclofenac, indomethacin, testosterone undecanoate, frovatriptan, theophylline, dichlofenamide, tapentadol" src="https://user-images.githubusercontent.com/61669512/127979608-b87f2ea5-2a10-4a19-b6fb-dbe3bfe14b2d.png">
+
+## References
+1. Alpren, J.D., Song, J. and Stauffer, W.M. (2016) Essential Medicines in the United States - Why Access is Diminishing, _The New England Journal of Medicine_, 374(20), pp 1904-1907 DOI:10.1056/NEJMp1601559
+2. Marsh, T. (2020) Live Updates: January Drug Price Hikes Are Here, _GoodRx_, accessed 24 March 2021 <https://www.goodrx.com/blog/january-drug-price-hikes-2020/>
+3. Marsh, T. (2021) Live Updates: January 2021 Drug Price Increases, _GoodRx_, accessed 24 March 2021 <hhttps://www.goodrx.com/blog/january-drug-price-hikes-2021//>
