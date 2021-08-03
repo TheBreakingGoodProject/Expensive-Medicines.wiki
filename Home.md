@@ -10,10 +10,11 @@ Below you will find a list of medicines that have been increasing in price or ar
 <img width="1000" alt="the chemical structures of medicines that have increase in price in 2020 and/or 2021; vorpaxar, clorazepate, triamterene, isocarboxazid, diclofenac, indomethacin, testosterone undecanoate, frovatriptan, theophylline, dichlofenamide, tapentadol" src="https://user-images.githubusercontent.com/61669512/127979608-b87f2ea5-2a10-4a19-b6fb-dbe3bfe14b2d.png">
 
 
-## The most expensive small molecule medicines in 2021<sup>4</sup>
-<img width="1000" alt="the chemical structures of the most expensive small molecule medicines in 2021; lonafarnib, cladribine, lomitapide, glycerol phenylbutyrate, chenodiol, larotrectinib, berotralstat, ripretinib, enasidenib, avapritinib, mifepristone, eliglustat" src="https://user-images.githubusercontent.com/61669512/127982106-cf023291-0a28-433d-8e46-5290fb97df44.png">
+## The most expensive small molecule medicines in the USA in 2021<sup>4</sup>
+<img width="1000" alt="the chemical structures of the most expensive small molecule medicines in  2021; lonafarnib, cladribine, lomitapide, glycerol phenylbutyrate, chenodiol, larotrectinib, berotralstat, ripretinib, enasidenib, avapritinib, mifepristone, eliglustat" src="https://user-images.githubusercontent.com/61669512/127982106-cf023291-0a28-433d-8e46-5290fb97df44.png">
 
 ## References
-1. Alpren, J.D., Song, J. and Stauffer, W.M. (2016) Essential Medicines in the United States - Why Access is Diminishing, _The New England Journal of Medicine_, 374(20), pp 1904-1907 DOI:10.1056/NEJMp1601559
+1. Alpren, J.D., Song, J. and Stauffer, W.M. (2016) Essential Medicines in the United States - Why Access is Diminishing, _The New England Journal of Medicine_, 374(20), pp 1904-1907 DOI:[10.1056/NEJMp1601559](https://www.nejm.org/doi/10.1056/NEJMp1601559)
 2. Marsh, T. (2020) Live Updates: January Drug Price Hikes Are Here, _GoodRx_, accessed 24 March 2021 <https://www.goodrx.com/blog/january-drug-price-hikes-2020/>
 3. Marsh, T. (2021) Live Updates: January 2021 Drug Price Increases, _GoodRx_, accessed 24 March 2021 <https://www.goodrx.com/blog/january-drug-price-hikes-2021/>
+4. Chase, L. (2021) The 20 Most Expensive Prescription Drugs in the U.S.A., _GoodRx_, accessed 24 March 2021 <https://www.goodrx.com/blog/20-most-expensive-drugs-in-the-usa/>
